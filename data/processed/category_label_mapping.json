@@ -1,0 +1,16 @@
+{
+    "label2id": {
+        "account access": 0,
+        "billing": 1,
+        "product": 2,
+        "shipping": 3,
+        "technical support": 4
+    },
+    "id2label": {
+        "0": "account access",
+        "1": "billing",
+        "2": "product",
+        "3": "shipping",
+        "4": "technical support"
+    }
+}

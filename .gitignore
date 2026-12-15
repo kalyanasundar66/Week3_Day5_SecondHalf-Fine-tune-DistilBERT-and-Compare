@@ -1,0 +1,77 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==============================
+# Virtual Environment
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ==============================
+# IDE and Editor
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Python Packaging
+# ==============================
+build/
+dist/
+*.egg-info/
+
+# ==============================
+# Environment Variables
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Logs and Temporary Files
+# ==============================
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Model Checkpoints
+# ==============================
+models/checkpoints/
+models/distilbert_category/checkpoint-*/
+
+# ==============================
+# Hugging Face Cache
+# ==============================
+.cache/
+.cache/huggingface/
+**/.cache/
+
+# ==============================
+# TensorBoard
+# ==============================
+runs/
+logs/
+
+# ==============================
+# Temporary Files
+# ==============================
+*.swp
+*.swo
+*~

@@ -1,0 +1,91 @@
+text,actual_category,predicted_category
+customer reports package marked delivered but not received. please check the issue and provide an update. please provide an update at the earliest.,shipping,shipping
+customer reports received a damaged delivery package. i have already contacted customer support. this is affecting my regular activities.,shipping,shipping
+customer reports system becomes very slow during usage. i have already contacted customer support. this is affecting my regular activities.,technical support,technical support
+customer reports two factor authentication is failing. i have already contacted customer support. there is no immediate impact on my work.,account access,account access
+customer reports incorrect amount charged on my invoice. i have already contacted customer support. this is completely blocking my business operations.,billing,billing
+customer reports not receiving account verification email. please check the issue and provide an update. the issue is manageable at the moment.,account access,account access
+customer reports product is not working as expected. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,product,product
+customer reports request to change delivery address. please check the issue and provide an update. the issue is manageable at the moment.,shipping,shipping
+customer reports unable to access my user profile. i need assistance from your support team. this is delaying my usual work.,account access,account access
+customer reports received a defective product. i need assistance from your support team. please escalate this issue urgently.,product,product
+customer reports request for product replacement. this issue started after my recent purchase. this can be addressed during normal support hours.,product,product
+customer reports incorrect amount charged on my invoice. i have already contacted customer support. this is affecting my regular activities.,billing,billing
+customer reports application crashes when opening dashboard. i need assistance from your support team. please escalate this issue urgently.,technical support,technical support
+customer reports website is not loading properly. please check the issue and provide an update. please provide an update at the earliest.,technical support,technical support
+customer reports request to change registered email address. this issue started after my recent purchase. i need this resolved as soon as possible.,account access,account access
+customer reports shipment is still showing as pending. this issue started after my recent purchase. this can be addressed during normal support hours.,shipping,shipping
+customer reports system becomes very slow during usage. i need assistance from your support team. please resolve this at your convenience.,technical support,technical support
+customer reports system becomes very slow during usage. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,technical support,technical support
+customer reports request to update billing information. i need assistance from your support team. please resolve this at your convenience.,billing,billing
+customer reports account login details are not accepted. i need assistance from your support team. please escalate this issue urgently.,account access,account access
+customer reports mobile application keeps freezing. i have already contacted customer support. there is no immediate impact on my work.,technical support,technical support
+customer reports shipment is still showing as pending. this issue started after my recent purchase. i cannot continue my work until this is fixed.,shipping,shipping
+customer reports product stopped working after installation. please check the issue and provide an update. the issue is manageable at the moment.,product,product
+customer reports application crashes when opening dashboard. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,technical support,technical support
+customer reports received a defective product. i need assistance from your support team. this is delaying my usual work.,product,product
+customer reports product quality is not satisfactory. i need assistance from your support team. this is delaying my usual work.,product,product
+customer reports delivery date keeps getting postponed. this issue started after my recent purchase. i cannot continue my work until this is fixed.,shipping,shipping
+customer reports software displays an unexpected error. please check the issue and provide an update. the issue is manageable at the moment.,technical support,technical support
+customer reports received a damaged delivery package. please check the issue and provide an update. the issue is manageable at the moment.,shipping,shipping
+customer reports request to update billing information. i have already contacted customer support. there is no immediate impact on my work.,billing,billing
+customer reports unable to configure purchased product. i have already contacted customer support. this is completely blocking my business operations.,product,product
+customer reports two factor authentication is failing. i have already contacted customer support. this is completely blocking my business operations.,account access,account access
+customer reports received a damaged delivery package. i have already contacted customer support. there is no immediate impact on my work.,shipping,shipping
+customer reports payment transaction failed. please check the issue and provide an update. the issue is manageable at the moment.,billing,billing
+customer reports unable to configure purchased product. this issue started after my recent purchase. i need this resolved as soon as possible.,product,product
+customer reports product features are different from description. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,product,product
+customer reports received a damaged delivery package. please check the issue and provide an update. the issue is causing a major service disruption.,shipping,shipping
+customer reports duplicate payment deducted from my account. i have already contacted customer support. this is affecting my regular activities.,billing,billing
+customer reports missing accessories in product package. this issue started after my recent purchase. i cannot continue my work until this is fixed.,product,product
+customer reports request to update billing information. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,billing,billing
+customer reports request for product replacement. this issue started after my recent purchase. i need this resolved as soon as possible.,product,product
+customer reports received a defective product. i have already contacted customer support. there is no immediate impact on my work.,product,product
+customer reports package tracking information is not updating. this issue started after my recent purchase. i need this resolved as soon as possible.,shipping,shipping
+customer reports duplicate payment deducted from my account. i have already contacted customer support. there is no immediate impact on my work.,billing,billing
+customer reports product quality is not satisfactory. please check the issue and provide an update. the issue is manageable at the moment.,product,product
+customer reports unexpected charges on monthly bill. i have tried the suggested troubleshooting steps. this requires immediate attention.,billing,billing
+customer reports unable to download generated reports. please check the issue and provide an update. please provide an update at the earliest.,technical support,technical support
+customer reports package marked delivered but not received. i have tried the suggested troubleshooting steps. this requires immediate attention.,shipping,shipping
+customer reports delivery date keeps getting postponed. i have tried the suggested troubleshooting steps. this requires immediate attention.,shipping,shipping
+customer reports account login details are not accepted. this issue started after my recent purchase. i need this resolved as soon as possible.,account access,account access
+customer reports software displays an unexpected error. i have tried the suggested troubleshooting steps. this requires immediate attention.,technical support,technical support
+customer reports password reset link is not working. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,account access,account access
+customer reports two factor authentication is failing. please check the issue and provide an update. the issue is manageable at the moment.,account access,account access
+customer reports system becomes very slow during usage. please check the issue and provide an update. the issue is causing a major service disruption.,technical support,technical support
+customer reports website is not loading properly. i have already contacted customer support. there is no immediate impact on my work.,technical support,technical support
+customer reports incorrect amount charged on my invoice. i have tried the suggested troubleshooting steps. this requires immediate attention.,billing,billing
+customer reports request to change registered email address. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,account access,account access
+customer reports application crashes when opening dashboard. i need assistance from your support team. this is delaying my usual work.,technical support,technical support
+customer reports two factor authentication is failing. i have tried the suggested troubleshooting steps. this requires immediate attention.,account access,account access
+customer reports unable to download generated reports. i have tried the suggested troubleshooting steps. this requires immediate attention.,technical support,technical support
+customer reports order has not arrived at the expected address. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,shipping,shipping
+customer reports unable to configure purchased product. this issue started after my recent purchase. i cannot continue my work until this is fixed.,product,product
+customer reports received a damaged delivery package. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,shipping,shipping
+customer reports unable to download generated reports. i have already contacted customer support. this is affecting my regular activities.,technical support,technical support
+customer reports incorrect amount charged on my invoice. please check the issue and provide an update. please provide an update at the earliest.,billing,billing
+customer reports unable to download generated reports. please check the issue and provide an update. the issue is causing a major service disruption.,technical support,technical support
+customer reports package marked delivered but not received. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,shipping,shipping
+customer reports two factor authentication is failing. i need assistance from your support team. this is delaying my usual work.,account access,account access
+customer reports subscription payment charged twice. please check the issue and provide an update. the issue is manageable at the moment.,billing,billing
+customer reports missing accessories in product package. i have tried the suggested troubleshooting steps. this requires immediate attention.,product,product
+customer reports subscription payment charged twice. this issue started after my recent purchase. i need this resolved as soon as possible.,billing,billing
+customer reports wrong item delivered to my address. i need assistance from your support team. this is delaying my usual work.,shipping,shipping
+customer reports system becomes very slow during usage. i have tried the suggested troubleshooting steps. this requires immediate attention.,technical support,technical support
+customer reports invoice contains incorrect tax details. please check the issue and provide an update. please provide an update at the earliest.,billing,billing
+customer reports product stopped working after installation. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,product,product
+customer reports request to update billing information. i have tried the suggested troubleshooting steps. this requires immediate attention.,billing,billing
+customer reports subscription payment charged twice. i have already contacted customer support. this is completely blocking my business operations.,billing,billing
+customer reports unable to log in to my account. i have already contacted customer support. this is completely blocking my business operations.,account access,account access
+customer reports mobile application keeps freezing. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,technical support,technical support
+customer reports unexpected charges on monthly bill. i need assistance from your support team. please escalate this issue urgently.,billing,billing
+customer reports account login details are not accepted. i have already contacted customer support. there is no immediate impact on my work.,account access,account access
+customer reports payment transaction failed. this issue started after my recent purchase. i need this resolved as soon as possible.,billing,billing
+customer reports received a defective product. i have already contacted customer support. this is completely blocking my business operations.,product,product
+customer reports package tracking information is not updating. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,shipping,shipping
+customer reports password reset link is not working. this issue started after my recent purchase. this can be addressed during normal support hours.,account access,account access
+customer reports unable to configure purchased product. i have already contacted customer support. there is no immediate impact on my work.,product,product
+customer reports unable to access my user profile. i have already contacted customer support. this is completely blocking my business operations.,account access,account access
+customer reports not receiving account verification email. i have tried the suggested troubleshooting steps. this requires immediate attention.,account access,account access
+customer reports request to change delivery address. this issue started after my recent purchase. i cannot continue my work until this is fixed.,shipping,shipping
+customer reports two factor authentication is failing. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,account access,account access

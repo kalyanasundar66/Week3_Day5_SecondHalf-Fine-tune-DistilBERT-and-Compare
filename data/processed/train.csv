@@ -1,0 +1,421 @@
+ticket_id,text,category,priority
+260,customer reports two factor authentication is failing. i need assistance from your support team. please resolve this at your convenience.,account access,low
+102,customer reports invoice contains incorrect tax details. this issue started after my recent purchase. i cannot continue my work until this is fixed.,billing,high
+35,customer reports subscription payment charged twice. i need assistance from your support team. please resolve this at your convenience.,billing,low
+82,customer reports incorrect amount charged on my invoice. this issue started after my recent purchase. i cannot continue my work until this is fixed.,billing,high
+589,customer reports product quality is not satisfactory. please check the issue and provide an update. the issue is causing a major service disruption.,product,high
+96,customer reports unexpected charges on monthly bill. i have already contacted customer support. this is completely blocking my business operations.,billing,high
+441,customer reports order has not arrived at the expected address. i have already contacted customer support. this is completely blocking my business operations.,shipping,high
+430,customer reports package marked delivered but not received. i need assistance from your support team. this is delaying my usual work.,shipping,medium
+478,customer reports shipment is still showing as pending. i have tried the suggested troubleshooting steps. this requires immediate attention.,shipping,high
+351,customer reports account login details are not accepted. i have already contacted customer support. this is completely blocking my business operations.,account access,high
+520,customer reports product stopped working after installation. i need assistance from your support team. please resolve this at your convenience.,product,low
+435,customer reports request to change delivery address. i need assistance from your support team. this is delaying my usual work.,shipping,medium
+286,customer reports password reset link is not working. i have already contacted customer support. this is affecting my regular activities.,account access,medium
+117,customer reports request to update billing information. this issue started after my recent purchase. i cannot continue my work until this is fixed.,billing,high
+528,customer reports received a defective product. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,product,medium
+233,customer reports email notifications are not working. i have tried the suggested troubleshooting steps. this requires immediate attention.,technical support,high
+545,customer reports missing accessories in product package. i need assistance from your support team. this is delaying my usual work.,product,medium
+327,customer reports password reset link is not working. this issue started after my recent purchase. i cannot continue my work until this is fixed.,account access,high
+26,customer reports payment transaction failed. i have already contacted customer support. there is no immediate impact on my work.,billing,low
+296,customer reports two factor authentication is failing. i have already contacted customer support. this is affecting my regular activities.,account access,medium
+57,customer reports unexpected charges on monthly bill. this issue started after my recent purchase. i need this resolved as soon as possible.,billing,medium
+451,customer reports received a damaged delivery package. i have already contacted customer support. this is completely blocking my business operations.,shipping,high
+415,customer reports received a damaged delivery package. i need assistance from your support team. this is delaying my usual work.,shipping,medium
+48,customer reports refund not received after payment. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,billing,medium
+131,customer reports unable to upload documents. i have already contacted customer support. there is no immediate impact on my work.,technical support,low
+434,customer reports request to change delivery address. please check the issue and provide an update. please provide an update at the earliest.,shipping,medium
+13,customer reports duplicate payment deducted from my account. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,billing,low
+58,customer reports unexpected charges on monthly bill. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,billing,medium
+166,customer reports website is not loading properly. i have already contacted customer support. this is affecting my regular activities.,technical support,medium
+1,customer reports incorrect amount charged on my invoice. i have already contacted customer support. there is no immediate impact on my work.,billing,low
+177,customer reports software displays an unexpected error. this issue started after my recent purchase. i need this resolved as soon as possible.,technical support,medium
+184,customer reports system becomes very slow during usage. please check the issue and provide an update. please provide an update at the earliest.,technical support,medium
+358,customer reports unable to access my user profile. i have tried the suggested troubleshooting steps. this requires immediate attention.,account access,high
+412,customer reports received a damaged delivery package. this issue started after my recent purchase. i need this resolved as soon as possible.,shipping,medium
+194,customer reports email notifications are not working. please check the issue and provide an update. please provide an update at the earliest.,technical support,medium
+301,customer reports not receiving account verification email. i have already contacted customer support. this is affecting my regular activities.,account access,medium
+447,customer reports package tracking information is not updating. this issue started after my recent purchase. i cannot continue my work until this is fixed.,shipping,high
+600,customer reports product stopped working after installation. i need assistance from your support team. please escalate this issue urgently.,product,high
+20,customer reports unexpected charges on monthly bill. i need assistance from your support team. please resolve this at your convenience.,billing,low
+209,customer reports website is not loading properly. please check the issue and provide an update. the issue is causing a major service disruption.,technical support,high
+31,customer reports subscription payment charged twice. i have already contacted customer support. there is no immediate impact on my work.,billing,low
+12,customer reports duplicate payment deducted from my account. this issue started after my recent purchase. this can be addressed during normal support hours.,billing,low
+326,customer reports password reset link is not working. i have already contacted customer support. this is completely blocking my business operations.,account access,high
+262,customer reports not receiving account verification email. this issue started after my recent purchase. this can be addressed during normal support hours.,account access,low
+504,customer reports missing accessories in product package. please check the issue and provide an update. the issue is manageable at the moment.,product,low
+33,customer reports subscription payment charged twice. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,billing,low
+144,customer reports system becomes very slow during usage. please check the issue and provide an update. the issue is manageable at the moment.,technical support,low
+60,customer reports unexpected charges on monthly bill. i need assistance from your support team. this is delaying my usual work.,billing,medium
+142,customer reports system becomes very slow during usage. this issue started after my recent purchase. this can be addressed during normal support hours.,technical support,low
+571,customer reports product features are different from description. i have already contacted customer support. this is completely blocking my business operations.,product,high
+278,customer reports unable to access my user profile. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,account access,low
+10,customer reports refund not received after payment. i need assistance from your support team. please resolve this at your convenience.,billing,low
+469,customer reports package marked delivered but not received. please check the issue and provide an update. the issue is causing a major service disruption.,shipping,high
+155,customer reports email notifications are not working. i need assistance from your support team. please resolve this at your convenience.,technical support,low
+153,customer reports email notifications are not working. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,technical support,low
+319,customer reports unable to access my user profile. please check the issue and provide an update. please provide an update at the earliest.,account access,medium
+461,customer reports delivery date keeps getting postponed. i have already contacted customer support. this is completely blocking my business operations.,shipping,high
+521,customer reports product is not working as expected. i have already contacted customer support. this is affecting my regular activities.,product,medium
+128,customer reports website is not loading properly. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,technical support,low
+568,customer reports received a defective product. i have tried the suggested troubleshooting steps. this requires immediate attention.,product,high
+25,customer reports invoice contains incorrect tax details. i need assistance from your support team. please resolve this at your convenience.,billing,low
+158,customer reports unable to download generated reports. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,technical support,low
+492,customer reports product features are different from description. this issue started after my recent purchase. this can be addressed during normal support hours.,product,low
+90,customer reports refund not received after payment. i need assistance from your support team. please escalate this issue urgently.,billing,high
+599,customer reports product stopped working after installation. please check the issue and provide an update. the issue is causing a major service disruption.,product,high
+449,customer reports package tracking information is not updating. please check the issue and provide an update. the issue is causing a major service disruption.,shipping,high
+24,customer reports invoice contains incorrect tax details. please check the issue and provide an update. the issue is manageable at the moment.,billing,low
+389,customer reports package marked delivered but not received. please check the issue and provide an update. the issue is manageable at the moment.,shipping,low
+595,customer reports unable to configure purchased product. i need assistance from your support team. please escalate this issue urgently.,product,high
+363,customer reports order has not arrived at the expected address. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,shipping,low
+467,customer reports package marked delivered but not received. this issue started after my recent purchase. i cannot continue my work until this is fixed.,shipping,high
+553,customer reports unable to configure purchased product. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,product,medium
+562,customer reports product is not working as expected. this issue started after my recent purchase. i cannot continue my work until this is fixed.,product,high
+538,customer reports request for product replacement. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,product,medium
+61,customer reports invoice contains incorrect tax details. i have already contacted customer support. this is affecting my regular activities.,billing,medium
+585,customer reports missing accessories in product package. i need assistance from your support team. please escalate this issue urgently.,product,high
+243,customer reports unable to log in to my account. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,account access,low
+404,customer reports order has not arrived at the expected address. please check the issue and provide an update. please provide an update at the earliest.,shipping,medium
+176,customer reports software displays an unexpected error. i have already contacted customer support. this is affecting my regular activities.,technical support,medium
+245,customer reports unable to log in to my account. i need assistance from your support team. please resolve this at your convenience.,account access,low
+348,customer reports request to change registered email address. i have tried the suggested troubleshooting steps. this requires immediate attention.,account access,high
+94,customer reports duplicate payment deducted from my account. please check the issue and provide an update. the issue is causing a major service disruption.,billing,high
+313,customer reports account login details are not accepted. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,account access,medium
+531,customer reports product features are different from description. i have already contacted customer support. this is affecting my regular activities.,product,medium
+325,customer reports unable to log in to my account. i need assistance from your support team. please escalate this issue urgently.,account access,high
+116,customer reports request to update billing information. i have already contacted customer support. this is completely blocking my business operations.,billing,high
+590,customer reports product quality is not satisfactory. i need assistance from your support team. please escalate this issue urgently.,product,high
+138,customer reports software displays an unexpected error. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,technical support,low
+399,customer reports shipment is still showing as pending. please check the issue and provide an update. the issue is manageable at the moment.,shipping,low
+514,customer reports unable to configure purchased product. please check the issue and provide an update. the issue is manageable at the moment.,product,low
+252,customer reports account has been locked unexpectedly. this issue started after my recent purchase. this can be addressed during normal support hours.,account access,low
+587,customer reports product quality is not satisfactory. this issue started after my recent purchase. i cannot continue my work until this is fixed.,product,high
+487,customer reports received a defective product. this issue started after my recent purchase. this can be addressed during normal support hours.,product,low
+37,customer reports request to update billing information. this issue started after my recent purchase. this can be addressed during normal support hours.,billing,low
+316,customer reports unable to access my user profile. i have already contacted customer support. this is affecting my regular activities.,account access,medium
+317,customer reports unable to access my user profile. this issue started after my recent purchase. i need this resolved as soon as possible.,account access,medium
+471,customer reports request to change delivery address. i have already contacted customer support. this is completely blocking my business operations.,shipping,high
+534,customer reports product features are different from description. please check the issue and provide an update. please provide an update at the earliest.,product,medium
+419,customer reports wrong item delivered to my address. please check the issue and provide an update. please provide an update at the earliest.,shipping,medium
+440,customer reports shipment is still showing as pending. i need assistance from your support team. this is delaying my usual work.,shipping,medium
+269,customer reports request to change registered email address. please check the issue and provide an update. the issue is manageable at the moment.,account access,low
+470,customer reports package marked delivered but not received. i need assistance from your support team. please escalate this issue urgently.,shipping,high
+265,customer reports not receiving account verification email. i need assistance from your support team. please resolve this at your convenience.,account access,low
+494,customer reports product features are different from description. please check the issue and provide an update. the issue is manageable at the moment.,product,low
+575,customer reports product features are different from description. i need assistance from your support team. please escalate this issue urgently.,product,high
+456,customer reports wrong item delivered to my address. i have already contacted customer support. this is completely blocking my business operations.,shipping,high
+88,customer reports refund not received after payment. i have tried the suggested troubleshooting steps. this requires immediate attention.,billing,high
+475,customer reports request to change delivery address. i need assistance from your support team. please escalate this issue urgently.,shipping,high
+132,customer reports unable to upload documents. this issue started after my recent purchase. this can be addressed during normal support hours.,technical support,low
+380,customer reports wrong item delivered to my address. i need assistance from your support team. please resolve this at your convenience.,shipping,low
+318,customer reports unable to access my user profile. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,account access,medium
+362,customer reports order has not arrived at the expected address. this issue started after my recent purchase. this can be addressed during normal support hours.,shipping,low
+284,customer reports unable to log in to my account. please check the issue and provide an update. please provide an update at the earliest.,account access,medium
+490,customer reports received a defective product. i need assistance from your support team. please resolve this at your convenience.,product,low
+483,customer reports product is not working as expected. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,product,low
+322,customer reports unable to log in to my account. this issue started after my recent purchase. i cannot continue my work until this is fixed.,account access,high
+15,customer reports duplicate payment deducted from my account. i need assistance from your support team. please resolve this at your convenience.,billing,low
+549,customer reports product quality is not satisfactory. please check the issue and provide an update. please provide an update at the earliest.,product,medium
+225,customer reports system becomes very slow during usage. i need assistance from your support team. please escalate this issue urgently.,technical support,high
+573,customer reports product features are different from description. i have tried the suggested troubleshooting steps. this requires immediate attention.,product,high
+92,customer reports duplicate payment deducted from my account. this issue started after my recent purchase. i cannot continue my work until this is fixed.,billing,high
+542,customer reports missing accessories in product package. this issue started after my recent purchase. i need this resolved as soon as possible.,product,medium
+201,customer reports application crashes when opening dashboard. i have already contacted customer support. this is completely blocking my business operations.,technical support,high
+306,customer reports request to change registered email address. i have already contacted customer support. this is affecting my regular activities.,account access,medium
+381,customer reports delivery date keeps getting postponed. i have already contacted customer support. there is no immediate impact on my work.,shipping,low
+364,customer reports order has not arrived at the expected address. please check the issue and provide an update. the issue is manageable at the moment.,shipping,low
+496,customer reports request for product replacement. i have already contacted customer support. there is no immediate impact on my work.,product,low
+87,customer reports refund not received after payment. this issue started after my recent purchase. i cannot continue my work until this is fixed.,billing,high
+426,customer reports package marked delivered but not received. i have already contacted customer support. this is affecting my regular activities.,shipping,medium
+328,customer reports password reset link is not working. i have tried the suggested troubleshooting steps. this requires immediate attention.,account access,high
+230,customer reports mobile application keeps freezing. i need assistance from your support team. please escalate this issue urgently.,technical support,high
+375,customer reports received a damaged delivery package. i need assistance from your support team. please resolve this at your convenience.,shipping,low
+349,customer reports request to change registered email address. please check the issue and provide an update. the issue is causing a major service disruption.,account access,high
+42,customer reports incorrect amount charged on my invoice. this issue started after my recent purchase. i need this resolved as soon as possible.,billing,medium
+484,customer reports product is not working as expected. please check the issue and provide an update. the issue is manageable at the moment.,product,low
+329,customer reports password reset link is not working. please check the issue and provide an update. the issue is causing a major service disruption.,account access,high
+195,customer reports email notifications are not working. i need assistance from your support team. this is delaying my usual work.,technical support,medium
+488,customer reports received a defective product. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,product,low
+392,customer reports request to change delivery address. this issue started after my recent purchase. this can be addressed during normal support hours.,shipping,low
+500,customer reports request for product replacement. i need assistance from your support team. please resolve this at your convenience.,product,low
+84,customer reports incorrect amount charged on my invoice. please check the issue and provide an update. the issue is causing a major service disruption.,billing,high
+4,customer reports incorrect amount charged on my invoice. please check the issue and provide an update. the issue is manageable at the moment.,billing,low
+179,customer reports software displays an unexpected error. please check the issue and provide an update. please provide an update at the earliest.,technical support,medium
+428,customer reports package marked delivered but not received. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,shipping,medium
+207,customer reports website is not loading properly. this issue started after my recent purchase. i cannot continue my work until this is fixed.,technical support,high
+53,customer reports duplicate payment deducted from my account. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,billing,medium
+17,customer reports unexpected charges on monthly bill. this issue started after my recent purchase. this can be addressed during normal support hours.,billing,low
+73,customer reports subscription payment charged twice. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,billing,medium
+369,customer reports package tracking information is not updating. please check the issue and provide an update. the issue is manageable at the moment.,shipping,low
+8,customer reports refund not received after payment. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,billing,low
+372,customer reports received a damaged delivery package. this issue started after my recent purchase. this can be addressed during normal support hours.,shipping,low
+183,customer reports system becomes very slow during usage. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,technical support,medium
+270,customer reports request to change registered email address. i need assistance from your support team. please resolve this at your convenience.,account access,low
+437,customer reports shipment is still showing as pending. this issue started after my recent purchase. i need this resolved as soon as possible.,shipping,medium
+382,customer reports delivery date keeps getting postponed. this issue started after my recent purchase. this can be addressed during normal support hours.,shipping,low
+572,customer reports product features are different from description. this issue started after my recent purchase. i cannot continue my work until this is fixed.,product,high
+244,customer reports unable to log in to my account. please check the issue and provide an update. the issue is manageable at the moment.,account access,low
+370,customer reports package tracking information is not updating. i need assistance from your support team. please resolve this at your convenience.,shipping,low
+107,customer reports payment transaction failed. this issue started after my recent purchase. i cannot continue my work until this is fixed.,billing,high
+95,customer reports duplicate payment deducted from my account. i need assistance from your support team. please escalate this issue urgently.,billing,high
+250,customer reports password reset link is not working. i need assistance from your support team. please resolve this at your convenience.,account access,low
+27,customer reports payment transaction failed. this issue started after my recent purchase. this can be addressed during normal support hours.,billing,low
+427,customer reports package marked delivered but not received. this issue started after my recent purchase. i need this resolved as soon as possible.,shipping,medium
+330,customer reports password reset link is not working. i need assistance from your support team. please escalate this issue urgently.,account access,high
+290,customer reports password reset link is not working. i need assistance from your support team. this is delaying my usual work.,account access,medium
+149,customer reports mobile application keeps freezing. please check the issue and provide an update. the issue is manageable at the moment.,technical support,low
+257,customer reports two factor authentication is failing. this issue started after my recent purchase. this can be addressed during normal support hours.,account access,low
+476,customer reports shipment is still showing as pending. i have already contacted customer support. this is completely blocking my business operations.,shipping,high
+202,customer reports application crashes when opening dashboard. this issue started after my recent purchase. i cannot continue my work until this is fixed.,technical support,high
+438,customer reports shipment is still showing as pending. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,shipping,medium
+236,customer reports unable to download generated reports. i have already contacted customer support. this is completely blocking my business operations.,technical support,high
+237,customer reports unable to download generated reports. this issue started after my recent purchase. i cannot continue my work until this is fixed.,technical support,high
+491,customer reports product features are different from description. i have already contacted customer support. there is no immediate impact on my work.,product,low
+154,customer reports email notifications are not working. please check the issue and provide an update. the issue is manageable at the moment.,technical support,low
+122,customer reports application crashes when opening dashboard. this issue started after my recent purchase. this can be addressed during normal support hours.,technical support,low
+231,customer reports email notifications are not working. i have already contacted customer support. this is completely blocking my business operations.,technical support,high
+323,customer reports unable to log in to my account. i have tried the suggested troubleshooting steps. this requires immediate attention.,account access,high
+417,customer reports wrong item delivered to my address. this issue started after my recent purchase. i need this resolved as soon as possible.,shipping,medium
+193,customer reports email notifications are not working. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,technical support,medium
+105,customer reports invoice contains incorrect tax details. i need assistance from your support team. please escalate this issue urgently.,billing,high
+384,customer reports delivery date keeps getting postponed. please check the issue and provide an update. the issue is manageable at the moment.,shipping,low
+354,customer reports account login details are not accepted. please check the issue and provide an update. the issue is causing a major service disruption.,account access,high
+204,customer reports application crashes when opening dashboard. please check the issue and provide an update. the issue is causing a major service disruption.,technical support,high
+175,customer reports unable to upload documents. i need assistance from your support team. this is delaying my usual work.,technical support,medium
+431,customer reports request to change delivery address. i have already contacted customer support. this is affecting my regular activities.,shipping,medium
+289,customer reports password reset link is not working. please check the issue and provide an update. please provide an update at the earliest.,account access,medium
+410,customer reports package tracking information is not updating. i need assistance from your support team. this is delaying my usual work.,shipping,medium
+135,customer reports unable to upload documents. i need assistance from your support team. please resolve this at your convenience.,technical support,low
+101,customer reports invoice contains incorrect tax details. i have already contacted customer support. this is completely blocking my business operations.,billing,high
+49,customer reports refund not received after payment. please check the issue and provide an update. please provide an update at the earliest.,billing,medium
+85,customer reports incorrect amount charged on my invoice. i need assistance from your support team. please escalate this issue urgently.,billing,high
+342,customer reports not receiving account verification email. this issue started after my recent purchase. i cannot continue my work until this is fixed.,account access,high
+516,customer reports product stopped working after installation. i have already contacted customer support. there is no immediate impact on my work.,product,low
+579,customer reports request for product replacement. please check the issue and provide an update. the issue is causing a major service disruption.,product,high
+115,customer reports subscription payment charged twice. i need assistance from your support team. please escalate this issue urgently.,billing,high
+510,customer reports product quality is not satisfactory. i need assistance from your support team. please resolve this at your convenience.,product,low
+414,customer reports received a damaged delivery package. please check the issue and provide an update. please provide an update at the earliest.,shipping,medium
+191,customer reports email notifications are not working. i have already contacted customer support. this is affecting my regular activities.,technical support,medium
+464,customer reports delivery date keeps getting postponed. please check the issue and provide an update. the issue is causing a major service disruption.,shipping,high
+460,customer reports wrong item delivered to my address. i need assistance from your support team. please escalate this issue urgently.,shipping,high
+240,customer reports unable to download generated reports. i need assistance from your support team. please escalate this issue urgently.,technical support,high
+569,customer reports received a defective product. please check the issue and provide an update. the issue is causing a major service disruption.,product,high
+466,customer reports package marked delivered but not received. i have already contacted customer support. this is completely blocking my business operations.,shipping,high
+99,customer reports unexpected charges on monthly bill. please check the issue and provide an update. the issue is causing a major service disruption.,billing,high
+6,customer reports refund not received after payment. i have already contacted customer support. there is no immediate impact on my work.,billing,low
+212,customer reports unable to upload documents. this issue started after my recent purchase. i cannot continue my work until this is fixed.,technical support,high
+263,customer reports not receiving account verification email. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,account access,low
+150,customer reports mobile application keeps freezing. i need assistance from your support team. please resolve this at your convenience.,technical support,low
+418,customer reports wrong item delivered to my address. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,shipping,medium
+161,customer reports application crashes when opening dashboard. i have already contacted customer support. this is affecting my regular activities.,technical support,medium
+398,customer reports shipment is still showing as pending. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,shipping,low
+376,customer reports wrong item delivered to my address. i have already contacted customer support. there is no immediate impact on my work.,shipping,low
+444,customer reports order has not arrived at the expected address. please check the issue and provide an update. the issue is causing a major service disruption.,shipping,high
+293,customer reports account has been locked unexpectedly. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,account access,medium
+315,customer reports account login details are not accepted. i need assistance from your support team. this is delaying my usual work.,account access,medium
+347,customer reports request to change registered email address. this issue started after my recent purchase. i cannot continue my work until this is fixed.,account access,high
+172,customer reports unable to upload documents. this issue started after my recent purchase. i need this resolved as soon as possible.,technical support,medium
+480,customer reports shipment is still showing as pending. i need assistance from your support team. please escalate this issue urgently.,shipping,high
+596,customer reports product stopped working after installation. i have already contacted customer support. this is completely blocking my business operations.,product,high
+28,customer reports payment transaction failed. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,billing,low
+180,customer reports software displays an unexpected error. i need assistance from your support team. this is delaying my usual work.,technical support,medium
+198,customer reports unable to download generated reports. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,technical support,medium
+368,customer reports package tracking information is not updating. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,shipping,low
+309,customer reports request to change registered email address. please check the issue and provide an update. please provide an update at the earliest.,account access,medium
+453,customer reports received a damaged delivery package. i have tried the suggested troubleshooting steps. this requires immediate attention.,shipping,high
+91,customer reports duplicate payment deducted from my account. i have already contacted customer support. this is completely blocking my business operations.,billing,high
+536,customer reports request for product replacement. i have already contacted customer support. this is affecting my regular activities.,product,medium
+526,customer reports received a defective product. i have already contacted customer support. this is affecting my regular activities.,product,medium
+517,customer reports product stopped working after installation. this issue started after my recent purchase. this can be addressed during normal support hours.,product,low
+551,customer reports unable to configure purchased product. i have already contacted customer support. this is affecting my regular activities.,product,medium
+548,customer reports product quality is not satisfactory. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,product,medium
+255,customer reports account has been locked unexpectedly. i need assistance from your support team. please resolve this at your convenience.,account access,low
+533,customer reports product features are different from description. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,product,medium
+125,customer reports application crashes when opening dashboard. i need assistance from your support team. please resolve this at your convenience.,technical support,low
+532,customer reports product features are different from description. this issue started after my recent purchase. i need this resolved as soon as possible.,product,medium
+121,customer reports application crashes when opening dashboard. i have already contacted customer support. there is no immediate impact on my work.,technical support,low
+285,customer reports unable to log in to my account. i need assistance from your support team. this is delaying my usual work.,account access,medium
+258,customer reports two factor authentication is failing. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,account access,low
+133,customer reports unable to upload documents. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,technical support,low
+387,customer reports package marked delivered but not received. this issue started after my recent purchase. this can be addressed during normal support hours.,shipping,low
+242,customer reports unable to log in to my account. this issue started after my recent purchase. this can be addressed during normal support hours.,account access,low
+279,customer reports unable to access my user profile. please check the issue and provide an update. the issue is manageable at the moment.,account access,low
+541,customer reports missing accessories in product package. i have already contacted customer support. this is affecting my regular activities.,product,medium
+170,customer reports website is not loading properly. i need assistance from your support team. this is delaying my usual work.,technical support,medium
+69,customer reports payment transaction failed. please check the issue and provide an update. please provide an update at the earliest.,billing,medium
+108,customer reports payment transaction failed. i have tried the suggested troubleshooting steps. this requires immediate attention.,billing,high
+580,customer reports request for product replacement. i need assistance from your support team. please escalate this issue urgently.,product,high
+288,customer reports password reset link is not working. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,account access,medium
+287,customer reports password reset link is not working. this issue started after my recent purchase. i need this resolved as soon as possible.,account access,medium
+47,customer reports refund not received after payment. this issue started after my recent purchase. i need this resolved as soon as possible.,billing,medium
+473,customer reports request to change delivery address. i have tried the suggested troubleshooting steps. this requires immediate attention.,shipping,high
+234,customer reports email notifications are not working. please check the issue and provide an update. the issue is causing a major service disruption.,technical support,high
+482,customer reports product is not working as expected. this issue started after my recent purchase. this can be addressed during normal support hours.,product,low
+70,customer reports payment transaction failed. i need assistance from your support team. this is delaying my usual work.,billing,medium
+206,customer reports website is not loading properly. i have already contacted customer support. this is completely blocking my business operations.,technical support,high
+458,customer reports wrong item delivered to my address. i have tried the suggested troubleshooting steps. this requires immediate attention.,shipping,high
+103,customer reports invoice contains incorrect tax details. i have tried the suggested troubleshooting steps. this requires immediate attention.,billing,high
+221,customer reports system becomes very slow during usage. i have already contacted customer support. this is completely blocking my business operations.,technical support,high
+512,customer reports unable to configure purchased product. this issue started after my recent purchase. this can be addressed during normal support hours.,product,low
+554,customer reports unable to configure purchased product. please check the issue and provide an update. please provide an update at the earliest.,product,medium
+215,customer reports unable to upload documents. i need assistance from your support team. please escalate this issue urgently.,technical support,high
+396,customer reports shipment is still showing as pending. i have already contacted customer support. there is no immediate impact on my work.,shipping,low
+32,customer reports subscription payment charged twice. this issue started after my recent purchase. this can be addressed during normal support hours.,billing,low
+76,customer reports request to update billing information. i have already contacted customer support. this is affecting my regular activities.,billing,medium
+557,customer reports product stopped working after installation. this issue started after my recent purchase. i need this resolved as soon as possible.,product,medium
+66,customer reports payment transaction failed. i have already contacted customer support. this is affecting my regular activities.,billing,medium
+124,customer reports application crashes when opening dashboard. please check the issue and provide an update. the issue is manageable at the moment.,technical support,low
+305,customer reports not receiving account verification email. i need assistance from your support team. this is delaying my usual work.,account access,medium
+109,customer reports payment transaction failed. please check the issue and provide an update. the issue is causing a major service disruption.,billing,high
+272,customer reports account login details are not accepted. this issue started after my recent purchase. this can be addressed during normal support hours.,account access,low
+455,customer reports received a damaged delivery package. i need assistance from your support team. please escalate this issue urgently.,shipping,high
+502,customer reports missing accessories in product package. this issue started after my recent purchase. this can be addressed during normal support hours.,product,low
+232,customer reports email notifications are not working. this issue started after my recent purchase. i cannot continue my work until this is fixed.,technical support,high
+246,customer reports password reset link is not working. i have already contacted customer support. there is no immediate impact on my work.,account access,low
+178,customer reports software displays an unexpected error. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,technical support,medium
+281,customer reports unable to log in to my account. i have already contacted customer support. this is affecting my regular activities.,account access,medium
+97,customer reports unexpected charges on monthly bill. this issue started after my recent purchase. i cannot continue my work until this is fixed.,billing,high
+413,customer reports received a damaged delivery package. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,shipping,medium
+292,customer reports account has been locked unexpectedly. this issue started after my recent purchase. i need this resolved as soon as possible.,account access,medium
+127,customer reports website is not loading properly. this issue started after my recent purchase. this can be addressed during normal support hours.,technical support,low
+174,customer reports unable to upload documents. please check the issue and provide an update. please provide an update at the earliest.,technical support,medium
+275,customer reports account login details are not accepted. i need assistance from your support team. please resolve this at your convenience.,account access,low
+357,customer reports unable to access my user profile. this issue started after my recent purchase. i cannot continue my work until this is fixed.,account access,high
+216,customer reports software displays an unexpected error. i have already contacted customer support. this is completely blocking my business operations.,technical support,high
+5,customer reports incorrect amount charged on my invoice. i need assistance from your support team. please resolve this at your convenience.,billing,low
+416,customer reports wrong item delivered to my address. i have already contacted customer support. this is affecting my regular activities.,shipping,medium
+345,customer reports not receiving account verification email. i need assistance from your support team. please escalate this issue urgently.,account access,high
+86,customer reports refund not received after payment. i have already contacted customer support. this is completely blocking my business operations.,billing,high
+89,customer reports refund not received after payment. please check the issue and provide an update. the issue is causing a major service disruption.,billing,high
+114,customer reports subscription payment charged twice. please check the issue and provide an update. the issue is causing a major service disruption.,billing,high
+383,customer reports delivery date keeps getting postponed. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,shipping,low
+187,customer reports mobile application keeps freezing. this issue started after my recent purchase. i need this resolved as soon as possible.,technical support,medium
+185,customer reports system becomes very slow during usage. i need assistance from your support team. this is delaying my usual work.,technical support,medium
+310,customer reports request to change registered email address. i need assistance from your support team. this is delaying my usual work.,account access,medium
+377,customer reports wrong item delivered to my address. this issue started after my recent purchase. this can be addressed during normal support hours.,shipping,low
+474,customer reports request to change delivery address. please check the issue and provide an update. the issue is causing a major service disruption.,shipping,high
+581,customer reports missing accessories in product package. i have already contacted customer support. this is completely blocking my business operations.,product,high
+535,customer reports product features are different from description. i need assistance from your support team. this is delaying my usual work.,product,medium
+432,customer reports request to change delivery address. this issue started after my recent purchase. i need this resolved as soon as possible.,shipping,medium
+55,customer reports duplicate payment deducted from my account. i need assistance from your support team. this is delaying my usual work.,billing,medium
+303,customer reports not receiving account verification email. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,account access,medium
+393,customer reports request to change delivery address. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,shipping,low
+30,customer reports payment transaction failed. i need assistance from your support team. please resolve this at your convenience.,billing,low
+189,customer reports mobile application keeps freezing. please check the issue and provide an update. please provide an update at the earliest.,technical support,medium
+556,customer reports product stopped working after installation. i have already contacted customer support. this is affecting my regular activities.,product,medium
+140,customer reports software displays an unexpected error. i need assistance from your support team. please resolve this at your convenience.,technical support,low
+386,customer reports package marked delivered but not received. i have already contacted customer support. there is no immediate impact on my work.,shipping,low
+333,customer reports account has been locked unexpectedly. i have tried the suggested troubleshooting steps. this requires immediate attention.,account access,high
+210,customer reports website is not loading properly. i need assistance from your support team. please escalate this issue urgently.,technical support,high
+485,customer reports product is not working as expected. i need assistance from your support team. please resolve this at your convenience.,product,low
+450,customer reports package tracking information is not updating. i need assistance from your support team. please escalate this issue urgently.,shipping,high
+299,customer reports two factor authentication is failing. please check the issue and provide an update. please provide an update at the earliest.,account access,medium
+173,customer reports unable to upload documents. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,technical support,medium
+273,customer reports account login details are not accepted. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,account access,low
+274,customer reports account login details are not accepted. please check the issue and provide an update. the issue is manageable at the moment.,account access,low
+560,customer reports product stopped working after installation. i need assistance from your support team. this is delaying my usual work.,product,medium
+421,customer reports delivery date keeps getting postponed. i have already contacted customer support. this is affecting my regular activities.,shipping,medium
+489,customer reports received a defective product. please check the issue and provide an update. the issue is manageable at the moment.,product,low
+498,customer reports request for product replacement. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,product,low
+171,customer reports unable to upload documents. i have already contacted customer support. this is affecting my regular activities.,technical support,medium
+594,customer reports unable to configure purchased product. please check the issue and provide an update. the issue is causing a major service disruption.,product,high
+539,customer reports request for product replacement. please check the issue and provide an update. please provide an update at the earliest.,product,medium
+280,customer reports unable to access my user profile. i need assistance from your support team. please resolve this at your convenience.,account access,low
+130,customer reports website is not loading properly. i need assistance from your support team. please resolve this at your convenience.,technical support,low
+340,customer reports two factor authentication is failing. i need assistance from your support team. please escalate this issue urgently.,account access,high
+567,customer reports received a defective product. this issue started after my recent purchase. i cannot continue my work until this is fixed.,product,high
+439,customer reports shipment is still showing as pending. please check the issue and provide an update. please provide an update at the earliest.,shipping,medium
+586,customer reports product quality is not satisfactory. i have already contacted customer support. this is completely blocking my business operations.,product,high
+192,customer reports email notifications are not working. this issue started after my recent purchase. i need this resolved as soon as possible.,technical support,medium
+119,customer reports request to update billing information. please check the issue and provide an update. the issue is causing a major service disruption.,billing,high
+203,customer reports application crashes when opening dashboard. i have tried the suggested troubleshooting steps. this requires immediate attention.,technical support,high
+190,customer reports mobile application keeps freezing. i need assistance from your support team. this is delaying my usual work.,technical support,medium
+324,customer reports unable to log in to my account. please check the issue and provide an update. the issue is causing a major service disruption.,account access,high
+54,customer reports duplicate payment deducted from my account. please check the issue and provide an update. please provide an update at the earliest.,billing,medium
+459,customer reports wrong item delivered to my address. please check the issue and provide an update. the issue is causing a major service disruption.,shipping,high
+503,customer reports missing accessories in product package. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,product,low
+402,customer reports order has not arrived at the expected address. this issue started after my recent purchase. i need this resolved as soon as possible.,shipping,medium
+339,customer reports two factor authentication is failing. please check the issue and provide an update. the issue is causing a major service disruption.,account access,high
+80,customer reports request to update billing information. i need assistance from your support team. this is delaying my usual work.,billing,medium
+452,customer reports received a damaged delivery package. this issue started after my recent purchase. i cannot continue my work until this is fixed.,shipping,high
+266,customer reports request to change registered email address. i have already contacted customer support. there is no immediate impact on my work.,account access,low
+148,customer reports mobile application keeps freezing. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,technical support,low
+43,customer reports incorrect amount charged on my invoice. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,billing,medium
+352,customer reports account login details are not accepted. this issue started after my recent purchase. i cannot continue my work until this is fixed.,account access,high
+390,customer reports package marked delivered but not received. i need assistance from your support team. please resolve this at your convenience.,shipping,low
+529,customer reports received a defective product. please check the issue and provide an update. please provide an update at the earliest.,product,medium
+253,customer reports account has been locked unexpectedly. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,account access,low
+360,customer reports unable to access my user profile. i need assistance from your support team. please escalate this issue urgently.,account access,high
+74,customer reports subscription payment charged twice. please check the issue and provide an update. please provide an update at the earliest.,billing,medium
+540,customer reports request for product replacement. i need assistance from your support team. this is delaying my usual work.,product,medium
+62,customer reports invoice contains incorrect tax details. this issue started after my recent purchase. i need this resolved as soon as possible.,billing,medium
+543,customer reports missing accessories in product package. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,product,medium
+141,customer reports system becomes very slow during usage. i have already contacted customer support. there is no immediate impact on my work.,technical support,low
+508,customer reports product quality is not satisfactory. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,product,low
+481,customer reports product is not working as expected. i have already contacted customer support. there is no immediate impact on my work.,product,low
+294,customer reports account has been locked unexpectedly. please check the issue and provide an update. please provide an update at the earliest.,account access,medium
+59,customer reports unexpected charges on monthly bill. please check the issue and provide an update. please provide an update at the earliest.,billing,medium
+391,customer reports request to change delivery address. i have already contacted customer support. there is no immediate impact on my work.,shipping,low
+152,customer reports email notifications are not working. this issue started after my recent purchase. this can be addressed during normal support hours.,technical support,low
+208,customer reports website is not loading properly. i have tried the suggested troubleshooting steps. this requires immediate attention.,technical support,high
+75,customer reports subscription payment charged twice. i need assistance from your support team. this is delaying my usual work.,billing,medium
+134,customer reports unable to upload documents. please check the issue and provide an update. the issue is manageable at the moment.,technical support,low
+268,customer reports request to change registered email address. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,account access,low
+136,customer reports software displays an unexpected error. i have already contacted customer support. there is no immediate impact on my work.,technical support,low
+3,customer reports incorrect amount charged on my invoice. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,billing,low
+19,customer reports unexpected charges on monthly bill. please check the issue and provide an update. the issue is manageable at the moment.,billing,low
+406,customer reports package tracking information is not updating. i have already contacted customer support. this is affecting my regular activities.,shipping,medium
+578,customer reports request for product replacement. i have tried the suggested troubleshooting steps. this requires immediate attention.,product,high
+563,customer reports product is not working as expected. i have tried the suggested troubleshooting steps. this requires immediate attention.,product,high
+229,customer reports mobile application keeps freezing. please check the issue and provide an update. the issue is causing a major service disruption.,technical support,high
+335,customer reports account has been locked unexpectedly. i need assistance from your support team. please escalate this issue urgently.,account access,high
+217,customer reports software displays an unexpected error. this issue started after my recent purchase. i cannot continue my work until this is fixed.,technical support,high
+401,customer reports order has not arrived at the expected address. i have already contacted customer support. this is affecting my regular activities.,shipping,medium
+68,customer reports payment transaction failed. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,billing,medium
+297,customer reports two factor authentication is failing. this issue started after my recent purchase. i need this resolved as soon as possible.,account access,medium
+129,customer reports website is not loading properly. please check the issue and provide an update. the issue is manageable at the moment.,technical support,low
+495,customer reports product features are different from description. i need assistance from your support team. please resolve this at your convenience.,product,low
+547,customer reports product quality is not satisfactory. this issue started after my recent purchase. i need this resolved as soon as possible.,product,medium
+164,customer reports application crashes when opening dashboard. please check the issue and provide an update. please provide an update at the earliest.,technical support,medium
+561,customer reports product is not working as expected. i have already contacted customer support. this is completely blocking my business operations.,product,high
+16,customer reports unexpected charges on monthly bill. i have already contacted customer support. there is no immediate impact on my work.,billing,low
+261,customer reports not receiving account verification email. i have already contacted customer support. there is no immediate impact on my work.,account access,low
+350,customer reports request to change registered email address. i need assistance from your support team. please escalate this issue urgently.,account access,high
+222,customer reports system becomes very slow during usage. this issue started after my recent purchase. i cannot continue my work until this is fixed.,technical support,high
+499,customer reports request for product replacement. please check the issue and provide an update. the issue is manageable at the moment.,product,low
+93,customer reports duplicate payment deducted from my account. i have tried the suggested troubleshooting steps. this requires immediate attention.,billing,high
+46,customer reports refund not received after payment. i have already contacted customer support. this is affecting my regular activities.,billing,medium
+598,customer reports product stopped working after installation. i have tried the suggested troubleshooting steps. this requires immediate attention.,product,high
+226,customer reports mobile application keeps freezing. i have already contacted customer support. this is completely blocking my business operations.,technical support,high
+443,customer reports order has not arrived at the expected address. i have tried the suggested troubleshooting steps. this requires immediate attention.,shipping,high
+522,customer reports product is not working as expected. this issue started after my recent purchase. i need this resolved as soon as possible.,product,medium
+283,customer reports unable to log in to my account. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,account access,medium
+367,customer reports package tracking information is not updating. this issue started after my recent purchase. this can be addressed during normal support hours.,shipping,low
+21,customer reports invoice contains incorrect tax details. i have already contacted customer support. there is no immediate impact on my work.,billing,low
+365,customer reports order has not arrived at the expected address. i need assistance from your support team. please resolve this at your convenience.,shipping,low
+513,customer reports unable to configure purchased product. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,product,low
+422,customer reports delivery date keeps getting postponed. this issue started after my recent purchase. i need this resolved as soon as possible.,shipping,medium
+71,customer reports subscription payment charged twice. i have already contacted customer support. this is affecting my regular activities.,billing,medium
+228,customer reports mobile application keeps freezing. i have tried the suggested troubleshooting steps. this requires immediate attention.,technical support,high
+409,customer reports package tracking information is not updating. please check the issue and provide an update. please provide an update at the earliest.,shipping,medium
+151,customer reports email notifications are not working. i have already contacted customer support. there is no immediate impact on my work.,technical support,low
+23,customer reports invoice contains incorrect tax details. i have tried the suggested troubleshooting steps. i would appreciate a response when convenient.,billing,low
+211,customer reports unable to upload documents. i have already contacted customer support. this is completely blocking my business operations.,technical support,high
+77,customer reports request to update billing information. this issue started after my recent purchase. i need this resolved as soon as possible.,billing,medium
+267,customer reports request to change registered email address. this issue started after my recent purchase. this can be addressed during normal support hours.,account access,low
+341,customer reports not receiving account verification email. i have already contacted customer support. this is completely blocking my business operations.,account access,high
+588,customer reports product quality is not satisfactory. i have tried the suggested troubleshooting steps. this requires immediate attention.,product,high
+9,customer reports refund not received after payment. please check the issue and provide an update. the issue is manageable at the moment.,billing,low
+366,customer reports package tracking information is not updating. i have already contacted customer support. there is no immediate impact on my work.,shipping,low
+182,customer reports system becomes very slow during usage. this issue started after my recent purchase. i need this resolved as soon as possible.,technical support,medium
+593,customer reports unable to configure purchased product. i have tried the suggested troubleshooting steps. this requires immediate attention.,product,high
+63,customer reports invoice contains incorrect tax details. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,billing,medium
+45,customer reports incorrect amount charged on my invoice. i need assistance from your support team. this is delaying my usual work.,billing,medium
+597,customer reports product stopped working after installation. this issue started after my recent purchase. i cannot continue my work until this is fixed.,product,high
+346,customer reports request to change registered email address. i have already contacted customer support. this is completely blocking my business operations.,account access,high
+524,customer reports product is not working as expected. please check the issue and provide an update. please provide an update at the earliest.,product,medium
+465,customer reports delivery date keeps getting postponed. i need assistance from your support team. please escalate this issue urgently.,shipping,high
+163,customer reports application crashes when opening dashboard. i have tried the suggested troubleshooting steps. the issue is causing some inconvenience.,technical support,medium
+314,customer reports account login details are not accepted. please check the issue and provide an update. please provide an update at the earliest.,account access,medium
+331,customer reports account has been locked unexpectedly. i have already contacted customer support. this is completely blocking my business operations.,account access,high
