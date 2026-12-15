@@ -2,6 +2,6 @@
     "model": "DistilBERT",
     "test_accuracy": 1.0,
     "test_macro_f1": 1.0,
-    "total_inference_time_seconds": 13.381616599857807,
-    "inference_time_per_ticket_ms": 148.68462888730897
+    "total_inference_time_seconds": 10.550553900189698,
+    "inference_time_per_ticket_ms": 117.22837666877442
 }

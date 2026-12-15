@@ -4,7 +4,7 @@
     "epochs": 3,
     "batch_size": 8,
     "learning_rate": 2e-05,
-    "training_time_seconds": 480.7535160998814,
+    "training_time_seconds": 447.67054060008377,
     "validation_accuracy": 1.0,
     "validation_macro_f1": 1.0
 }
