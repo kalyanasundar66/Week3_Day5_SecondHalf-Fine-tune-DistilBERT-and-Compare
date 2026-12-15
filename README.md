@@ -250,10 +250,10 @@ The inference benchmark was run with the following settings:
 
 | Model | Average total time | Average inference time per ticket |
 |---|---:|---:|
-| TF-IDF + Logistic Regression | 0.0968 seconds | 1.0761 ms |
-| DistilBERT | 7.9693 seconds | 88.5480 ms |
+| TF-IDF + Logistic Regression | 0.0719 seconds | 0.7989 ms |
+| DistilBERT | 7.5339 seconds | 83.7101 ms |
 
-DistilBERT took approximately **82.29 times longer per ticket** than the baseline model in this CPU benchmark.
+DistilBERT took approximately **104.78 times longer per ticket** than the baseline model in this CPU benchmark.
 
 These repeated-benchmark results are used for the final speed comparison. They should not be confused with the separate one-run timing printed by an individual evaluation script.
 
@@ -261,8 +261,8 @@ These repeated-benchmark results are used for the final speed comparison. They s
 
 | Model | Validation accuracy | Validation Macro F1 | Test accuracy | Test Macro F1 | Training time | Inference time per ticket |
 |---|---:|---:|---:|---:|---:|---:|
-| TF-IDF + Logistic Regression | 100% | 1.0000 | 100% | 1.0000 | Not recorded | 1.0761 ms |
-| DistilBERT | 100% | 1.0000 | 100% | 1.0000 | 447.67 seconds | 88.5480 ms |
+| TF-IDF + Logistic Regression | 100% | 1.0000 | 100% | 1.0000 | Not recorded | 0.7989 ms |
+| DistilBERT | 100% | 1.0000 | 100% | 1.0000 | 447.67 seconds | 83.7101 ms |
 
 **Note:** Baseline training time was not recorded in the available execution results. It is reported as “Not recorded” rather than estimated.
 
@@ -289,8 +289,8 @@ These repeated-benchmark results are used for the final speed comparison. They s
 ### Five-line justification
 
 1. Both TF-IDF + Logistic Regression and DistilBERT achieved 100% accuracy and 1.0000 Macro F1 on the validation and test datasets.
-2. TF-IDF + Logistic Regression achieved an average inference time of 1.0761 ms per ticket, compared with 88.5480 ms for DistilBERT.
-3. The baseline was approximately 82.29 times faster in the repeated CPU inference benchmark.
+2. TF-IDF + Logistic Regression achieved an average inference time of 0.7989 ms per ticket, compared with 83.7101 ms for DistilBERT.
+3. The baseline was approximately 104.78 times faster in the repeated CPU inference benchmark.
 4. Since both models achieved identical measured classification performance, DistilBERT did not provide a measurable accuracy improvement on this dataset to offset its higher computational cost.
 5. Therefore, TF-IDF + Logistic Regression is selected for deployment because it offers the same measured classification performance with faster inference and lower computational requirements.
 
